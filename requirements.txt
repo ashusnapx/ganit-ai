@@ -83,7 +83,7 @@ shellingham==1.5.4
 six==1.17.0
 smmap==5.0.2
 soundfile==0.13.1
-streamlit==1.52.1
+streamlit==1.54.0
 sympy==1.14.0
 tenacity==9.1.2
 tesseract==0.1.3
